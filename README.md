@@ -22,7 +22,7 @@ Diagnosed overfitting by contrasting training error against k-fold cross-validat
 Natural Language Processing<br>
 Processed unstructured text through tokenization, vectorization/embeddings, sequence modeling, and transformer-based architectures for text classification and language tasks.<br>
 
-How these projects prepare you for real-world ML tasks<br>
+How these projects prepared me for real-world ML tasks<br>
 •	Production-Ready Pipeline Architecture: Rather than running isolated notebooks, chaining transformers and estimators inside Scikit-Learn Pipeline objects ensures reproducibility and prevents data leakage between training and validation splits.<br>
 •	Algorithm Selection & Bias-Variance Management: Working across linear models, SVMs, tree ensembles, dimensionality reduction, and NLP equips you to match model complexity to data modality—tabular, high-dimensional, or unstructured text—while diagnosing underfitting and overfitting systematically.<br>
 •	Compute vs. Accuracy Trade-offs: Experiencing the runtime difference between exhaustive grid searches (~9 minutes) and randomized searches directly mirrors real-world engineering constraints where compute budgets dictate tuning strategies.<br>
